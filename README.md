@@ -9,6 +9,7 @@ An end-to-end pavement crack inspection system combining a lightweight instance 
 - **Full-Stack Inspection Platform:** Decoupled multi-page Streamlit dashboard (`Live`, `History`, `Map`, `Status`) featuring OpenCV mask-area severity grading, virtual GPS synchronization, SQLite persistence, and Pydeck GIS heatmaps.
 
 ## Quantitative Results (3,717-Image Crack Dataset, 179-Frame Video Stream)
+<img width="1920" height="1920" alt="train_batch0" src="https://github.com/user-attachments/assets/80d93622-14a0-424e-989a-a797e08c2e85" />
 
 | Model Architecture | Params (M) | Custom Modules | Mask mAP@0.5 | Mask mAP@0.5:0.95 | Avg Latency (ms) | P95 Latency (ms) |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: |

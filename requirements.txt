@@ -1,0 +1,28 @@
+# Environment: Python 3.10.x (e.g., 3.10.8) or 3.11 (PyTorch 2.1.2 has no wheels for 3.12+)
+# For NVIDIA GPU (CUDA 12.1), install PyTorch first:
+#   pip install torch==2.1.2 torchvision==0.16.2 --index-url https://download.pytorch.org/whl/cu121
+# Then install the remaining packages with:
+#   pip install -r requirements.txt
+
+# Deep Learning & YOLO
+torch==2.1.2
+torchvision==0.16.2
+ultralytics>=8.3.0
+
+# Vision & Scientific Computing
+numpy>=1.24.0,<2.0.0
+opencv-python>=4.8.0
+pandas>=2.0.0
+Pillow>=10.0.0
+PyYAML>=6.0
+matplotlib>=3.7.0
+scipy>=1.10.0
+
+# Web Dashboard & GIS Visualization
+streamlit>=1.30.0
+pydeck>=0.8.0
+folium>=0.15.0
+
+# Uncomment only if imported in your Platform/ or yolo/ scripts:
+# streamlit-folium>=0.18.0
+# plotly>=5.18.0
